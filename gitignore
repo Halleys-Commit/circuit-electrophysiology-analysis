@@ -1,0 +1,33 @@
+# Data files - keep raw data local, not on GitHub
+*.xls
+*.xlsx
+*.csv
+*.tsv
+
+# Images - generated outputs, don't need version control
+*.png
+*.tif
+*.tiff
+*.jpg
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.env
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
